@@ -1,0 +1,10 @@
+# Ignorar carpeta de entorno virtual (pesa mucho y no es tu código)
+venv/
+
+# Ignorar archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Ignorar archivos de configuración del sistema o editor
+.DS_Store
+.vscode/
